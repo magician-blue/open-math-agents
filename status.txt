@@ -1,0 +1,11 @@
+15:42:50 disk use: free 83590MB; base/.git 927MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/review-rows=1 /home/runner/work/open-math-agents/open-math-agents/spool=1 /home/runner/work/open-math-agents/open-math-agents/base=5261 
+15:42:47 base gc: 927 MB, 83590 MB free
+15:42:49 budget (GITHUB_TOKEN, limit 5000): core 4809, graphql 4997, queue 0, busy ?/46
+15:42:49 review disk: 83590 MB free, checkout budget 46
+15:42:51 pending: previous rejection reasons unavailable
+15:43:05 budget (GITHUB_TOKEN, limit 5000): core 4755, graphql 4997, queue 0, busy 0/46
+15:43:05 review disk: 83590 MB free, checkout budget 46
+15:43:05 budget pace: 202 calls/min, 57 min to reset, slots allowed 5
+15:43:19 budget (GITHUB_TOKEN, limit 5000): core 4719, graphql 4997, queue 947, busy 0/46
+15:43:19 review disk: 79086 MB free, checkout budget 46
+15:43:19 budget pace: 186 calls/min, 57 min to reset, slots allowed 6
